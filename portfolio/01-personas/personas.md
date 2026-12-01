@@ -28,8 +28,37 @@
 - **Never sure if a booking worked** → After booking, show a clear confirmation message saying it worked. If something goes wrong, show a message explaining what went wrong and what to do.
 - **Long paragraphs confuse him** → Use short, direct instructions. Show topic headings that open to reveal more detail when clicked, so pages are not overloaded but the information is still there.
 - **Looking for help with back and knee pain** → The services list will show "Physiotherapy" clearly, linking straight to a page with available sessions and dates.
+
+
+
 - 
-- 
+- ## Persona 2: Julie, 18
+**Based on:** Participant B
+
+**About her:** Julie is an 18-year-old football player who plays at national level. She has been getting muscle cramps and leg pain, and wants physiotherapy so she can keep playing. She is confident online, regularly books appointments herself, and uses a phone, laptop, PC and tablet.
+
+**Device:** Mostly her phone, but comfortable on any device
+**Digital confidence:** High
+
+**Goals:**
+- Ease her muscle cramps and leg pain through physiotherapy
+- Get expert advice so she can stay fit for football
+- Find and book a session quickly, at a time that fits around her training
+
+**Frustrations:**
+- Having to search again and again because links don't take her straight to what she needs
+- Slow websites
+- Too many adverts or too many bright colours
+- Not feeling 100% sure a booking has gone through, so she phones a few days before to double-check
+
+**Quote:** "I just want the link to take me straight to what I need. I don't want to keep searching."
+
+**What this means for my design:**
+- **Wants direct links, hates searching again and again** → Put clear links where she expects them, so each one takes her straight to the right page.
+- **Hates slow pages** → Keep the website smooth and fast, with lightweight images and not too much content on each page.
+- **Dislikes ads and too much colour** → Use a soft pastel colour palette so the site feels calm and not too bright, with no adverts.
+- **Phones to double-check bookings** → Show the booking details and the hub's phone number on the confirmation, so she can easily call to check if she wants to.
+- **Books around training** → Booking links open straight to the booking form, where she can see available dates and times.
 -
 - 
 - 
