@@ -59,7 +59,3 @@
 - **Dislikes ads and too much colour** → Use a soft pastel colour palette so the site feels calm and not too bright, with no adverts.
 - **Phones to double-check bookings** → Show the booking details and the hub's phone number on the confirmation, so she can easily call to check if she wants to.
 - **Books around training** → Booking links open straight to the booking form, where she can see available dates and times.
--
-- 
-- 
--
