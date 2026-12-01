@@ -26,7 +26,7 @@ Date: 30 Nov – 1 Dec 2026
 
 ## Participant B
 - **Age:** 18
-- **Relationship / situation:** [add, e.g. sister, student]
+- **Relationship / situation:**  sister
 - **Main device:** "I use my phone, but I am comfortable using other devices such as a laptop, PC or tablet."
 
 **Q: How confident do you feel using websites?**
