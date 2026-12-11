@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Restore Community Hub – physio, yoga and wellbeing support near you.">
+  <title>Restore Community Hub | Move better, feel better</title>
+  <!-- Atkinson Hyperlegible: a font designed for readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Tells the CSS that JavaScript is working (so the menu still works without it) -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Restore <span>Community Hub</span></a>
+
+      <!-- Phone number always visible: Persona James prefers booking by phone -->
+      <a href="tel:02079460123" class="call-btn">Call 020 7946 0123</a>
+
+      <button class="menu-btn" aria-expanded="false" aria-controls="main-nav">
+        <span aria-hidden="true">☰</span> Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="booking.html" class="nav-book">Book</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== WELCOME / HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="tagline">Physio, yoga and wellbeing support near you</p>
+        <h1>Move better, feel better</h1>
+        <p class="hero-text">Find friendly support and activities to help you feel your best.</p>
+        <div class="hero-buttons">
+          <a href="booking.html" class="btn btn-primary">Book a session</a>
+          <a href="#services" class="btn btn-secondary">See our services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES (card layout) ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our services</h2>
+        <p class="section-intro">Choose the support that is right for you.</p>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>Physiotherapy</h3>
+            <p>Expert help to ease knee, back and joint pain.</p>
+            <p class="card-days">Tuesday, Wednesday and Friday evening</p>
+            <!-- Direct link that pre-selects the service: Persona Julie dislikes searching again -->
+            <a href="booking.html?service=physio" class="card-link">Book physiotherapy <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Gentle Yoga</h3>
+            <p>Improve your flexibility and calm your mind.</p>
+            <p class="card-days">Monday and Saturday</p>
+            <a href="booking.html?service=yoga" class="card-link">Book gentle yoga <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Sports Injury &amp; Recovery</h3>
+            <p>Recover from injury and rebuild your strength.</p>
+            <p class="card-days">Thursday</p>
+            <a href="booking.html?service=sports" class="card-link">Book sports recovery <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Mental Wellbeing</h3>
+            <p>A safe space to talk, connect and feel more positive.</p>
+            <p class="card-days">Friday morning and Saturday</p>
+            <a href="booking.html?service=wellbeing" class="card-link">Book mental wellbeing <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UPCOMING CLASSES (only 3, to avoid overload – Hick's Law) ===== -->
+    <section id="classes" class="section section-alt">
+      <div class="container">
+        <h2>Upcoming classes</h2>
+        <p class="section-intro">Open Monday to Saturday. All sessions are free.</p>
+
+        <ul class="class-list">
+          <li class="class-item reveal">
+            <div>
+              <p class="class-when">Monday · 10:00</p>
+              <h3 class="class-name">Gentle Yoga</h3>
+            </div>
+            <a href="booking.html?service=yoga" class="btn btn-primary btn-small">Book<span class="visually-hidden"> Gentle Yoga, Monday 10:00</span></a>
+          </li>
+          <li class="class-item reveal">
+            <div>
+              <p class="class-when">Tuesday · 17:30</p>
+              <h3 class="class-name">Physiotherapy</h3>
+            </div>
+            <a href="booking.html?service=physio" class="btn btn-primary btn-small">Book<span class="visually-hidden"> Physiotherapy, Tuesday 17:30</span></a>
+          </li>
+          <li class="class-item reveal">
+            <div>
+              <p class="class-when">Thursday · 14:00</p>
+              <h3 class="class-name">Sports Injury &amp; Recovery</h3>
+            </div>
+            <a href="booking.html?service=sports" class="btn btn-primary btn-small">Book<span class="visually-hidden"> Sports Injury and Recovery, Thursday 14:00</span></a>
+          </li>
+        </ul>
+
+        <a href="booking.html#timetable" class="card-link">See the full weekly timetable <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ===== NEWS & SUCCESS STORIES ===== -->
+    <section id="news" class="section">
+      <div class="container">
+        <h2>News and stories</h2>
+        <div class="news-grid">
+          <article class="story reveal">
+            <p class="label">Success story</p>
+            <h3>Maria's story</h3>
+            <p>After months of back pain, Maria joined our weekly physiotherapy sessions. With regular support and gentle exercises, she slowly became more confident moving day to day.</p>
+            <blockquote>"I can finally pick up my grandchildren again."</blockquote>
+          </article>
+
+          <article class="card reveal">
+            <p class="label">News</p>
+            <h3>Evening sessions now available</h3>
+            <p>We now run sessions until 18:30, so you can visit after work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT & SUPPORT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact and support</h2>
+        <div class="contact-grid">
+          <div>
+            <p>Not sure what you need? Call us and we will help you choose.</p>
+            <ul class="contact-list">
+              <li><strong>Phone:</strong> <a href="tel:02079460123">020 7946 0123</a></li>
+              <li><strong>Email:</strong> <a href="mailto:hello@restorehub.co.uk">hello@restorehub.co.uk</a></li>
+              <li><strong>Address:</strong> 12 Green Lane, London</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Opening hours</h3>
+            <table class="hours">
+              <tr><td>Monday – Saturday</td><td>9:00 – 19:00</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Safety information, since the hub is not an emergency service -->
+        <div class="notice" role="note">
+          <strong>Need urgent help?</strong> In an emergency call 999. For urgent mental health support, call NHS 111 and choose option 2.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Restore Community Hub</p>
+      <p class="footer-note">University prototype – all contact details are fictional.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
