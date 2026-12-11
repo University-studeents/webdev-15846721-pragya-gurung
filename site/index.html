@@ -43,14 +43,24 @@
   <main id="main">
 
     <!-- ===== WELCOME / HERO ===== -->
-    <section class="hero">
-      <div class="container">
-        <p class="tagline">Physio, yoga and wellbeing support near you</p>
-        <h1>Move better, feel better</h1>
-        <p class="hero-text">Find friendly support and activities to help you feel your best.</p>
-        <div class="hero-buttons">
-          <a href="booking.html" class="btn btn-primary">Book a session</a>
-          <a href="#services" class="btn btn-secondary">See our services</a>
+         <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="tagline">Physio, yoga and wellbeing support near you</p>
+          <h1>Move better, feel better</h1>
+          <p class="hero-text">Find friendly support and activities to help you feel your best.</p>
+          <div class="hero-buttons">
+            <a href="booking.html" class="btn btn-primary">Book a session</a>
+            <a href="#services" class="btn btn-secondary">See our services</a>
+          </div>
+          <ul class="hero-points">
+            <li>Free sessions</li>
+            <li>All ages welcome</li>
+            <li>Open 6 days a week</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.jpg" alt="A small group doing a gentle stretching class together" width="640" height="480">
         </div>
       </div>
     </section>
@@ -63,6 +73,7 @@
 
         <div class="card-grid">
           <article class="card reveal">
+            <img src="images/physio.jpg" alt="" class="card-img" loading="lazy">
             <h3>Physiotherapy</h3>
             <p>Expert help to ease knee, back and joint pain.</p>
             <p class="card-days">Tuesday, Wednesday and Friday evening</p>
@@ -71,6 +82,7 @@
           </article>
 
           <article class="card reveal">
+            <img src="images/yoga.jpg" alt="" class="card-img" loading="lazy">
             <h3>Gentle Yoga</h3>
             <p>Improve your flexibility and calm your mind.</p>
             <p class="card-days">Monday and Saturday</p>
@@ -78,6 +90,7 @@
           </article>
 
           <article class="card reveal">
+            <img src="images/sports.jpg" alt="" class="card-img" loading="lazy">
             <h3>Sports Injury &amp; Recovery</h3>
             <p>Recover from injury and rebuild your strength.</p>
             <p class="card-days">Thursday</p>
@@ -85,6 +98,7 @@
           </article>
 
           <article class="card reveal">
+            <img src="images/wellbeing.jpg" alt="" class="card-img" loading="lazy">
             <h3>Mental Wellbeing</h3>
             <p>A safe space to talk, connect and feel more positive.</p>
             <p class="card-days">Friday morning and Saturday</p>
@@ -134,12 +148,15 @@
         <h2>News and stories</h2>
         <div class="news-grid">
           <article class="story reveal">
-            <p class="label">Success story</p>
-            <h3>Maria's story</h3>
-            <p>After months of back pain, Maria joined our weekly physiotherapy sessions. With regular support and gentle exercises, she slowly became more confident moving day to day.</p>
-            <blockquote>"I can finally pick up my grandchildren again."</blockquote>
+                     <article class="story reveal">
+            <img src="images/maria.jpg" alt="Maria smiling outdoors" class="story-img" loading="lazy">
+            <div>
+              <p class="label">Success story</p>
+              <h3>Maria's story</h3>
+              <p>After months of back pain, Maria joined our weekly physiotherapy sessions. With regular support and gentle exercises, she slowly became more confident moving day to day.</p>
+              <blockquote>"I can finally pick up my grandchildren again."</blockquote>
+            </div>
           </article>
-
           <article class="card reveal">
             <p class="label">News</p>
             <h3>Evening sessions now available</h3>
@@ -186,6 +203,7 @@
     <div class="container footer-inner">
       <p>© 2026 Restore Community Hub</p>
       <p class="footer-note">University prototype – all contact details are fictional.</p>
+            <p class="footer-note">Photos from Unsplash.</p>
     </div>
   </footer>
 
