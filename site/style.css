@@ -259,3 +259,4 @@ input, select {
 @media (min-width: 1000px) {
   .card-grid { grid-template-columns: repeat(4, 1fr); }
 }
+.hours th { text-align: left; font-weight: 400; padding: 8px 0; border-bottom: 1px solid var(--border); }
