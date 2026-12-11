@@ -13,3 +13,7 @@ Issues: missing meta description; Google Font and script.js render-blocking.
 Changes: added meta description, preconnect to fonts.gstatic.com, defer on script.js.
 After: Performance 97, Accessibility 100, Best Practices 96, SEO 100.
 Note: performance change is small and within Lighthouse's normal run-to-run variation.
+
+
+
+“Cognitive walkthrough showed James may worry about remembering his email. Changed the label to make it clear the field can be left blank.”
